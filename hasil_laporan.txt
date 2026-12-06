@@ -1,0 +1,12 @@
+========== LAPORAN MYCODEREPORT ==========
+
+1. tests\__init__.py | 0 baris | 0 fungsi
+2. test_thread.py | 20 baris | 1 fungsi
+3. test_main.py | 52 baris | 5 fungsi
+4. tests\test_tambahan.py | 67 baris | 5 fungsi
+5. main.py | 209 baris | 10 fungsi
+   PERINGATAN: main.py memiliki lebih dari 150 baris.
+
+Total file Python : 5
+Total jumlah baris: 348
+Total fungsi      : 21
